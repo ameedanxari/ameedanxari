@@ -31,10 +31,10 @@ Six AI agents, transparent monthly pricing, no contracts:
 | Agent | What it does |
 |---|---|
 | 🎯 **Lead Scout** | Monitors Google + local platforms for active intent in your service area |
-| 📞 **Follow-Up** | Auto-contacts every enquiry that didn't book — typically 30–40% more conversions |
+| 📞 **Follow-Up** | Auto-contacts every enquiry that didn't book, so fewer leads go cold |
 | 📥 **Intake & Triage** | Routes inbound from every channel into one qualified pipeline |
-| ⭐ **Review & Reputation** | Times Google review asks perfectly — typical +0.4 stars in 90 days |
-| 📅 **Scheduling & Dispatch** | Smart booking; reduces no-shows 40–60% |
+| ⭐ **Review & Reputation** | Times Google review asks well, to help build a stronger rating over time |
+| 📅 **Scheduling & Dispatch** | Smart booking that helps reduce no-shows |
 | 📊 **Reporting & Insight** | One short weekly summary in plain English |
 
 ### For teams → [creatrixe.com/partner/](https://creatrixe.com/partner/)
@@ -56,7 +56,7 @@ We charge a fraction of the value we deliver and stay with clients while it comp
 | Project | What it is |
 |---|---|
 | [**ai-prompt-library**](https://github.com/ameedanxari/ai-prompt-library) | Modular agentic prompt library — turn a brief into production-ready software specs. Built for small context windows. |
-| [**shamelagpt**](https://github.com/ameedanxari/shamelagpt) | Context-aware AI grounding responses in verified Islamic scholarship. Structured retrieval over a curated corpus. |
+| [**shamelagpt**](https://shamelagpt.com) | Context-aware AI grounding responses in verified Islamic scholarship. Structured retrieval over a curated corpus. |
 | [**menumaker**](https://github.com/ameedanxari/menumaker) | AI infrastructure for restaurants — OCR menu import, smart ordering, multi-tenant. Powers the [Khalas Kitchen](https://creatrixe.com/case-studies/khalas-kitchen/) case study. |
 
 ---
@@ -86,6 +86,6 @@ If you want to talk about AI for your business — local-shop or enterprise — 
 
 <div align="center">
 
-📞 **604-319-9464**  ·  📧 **hello@creatrixe.com**  ·  🌐 **[creatrixe.com](https://creatrixe.com)**
+📧 **hello@creatrixe.com**  ·  🌐 **[creatrixe.com](https://creatrixe.com)**
 
 </div>
